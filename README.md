@@ -1,3 +1,14 @@
+> **Project archived**
+>
+> Before AI coding tools became as capable as they are today, CRUD page generators
+> saved a lot of development time. I built Banna, a terminal UI for generating CRUD
+> pages, for my own projects and open-sourced it so others could use it too.
+>
+> Today, I find AI tools more effective for this work, even in the projects I built
+> Banna for. I’ve decided to archive Banna.
+>
+> Thanks for everything!
+
 <p align="center">
   <img src="assets/brand/banna.png" width="280" alt="Banna logo">
 </p>
